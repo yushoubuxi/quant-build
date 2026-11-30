@@ -9,7 +9,9 @@ portfolio_analysis.py
 # ============================================================
 # 运行产物（由 run.py 自动生成，不入库）
 # ============================================================
-work/results/
+work/results/*
+!work/results/data_audit.csv
+!work/results/candidate_panel.parquet
 work/dev_results/
 work/*_results/
 
